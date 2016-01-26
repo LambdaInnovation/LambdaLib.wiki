@@ -74,4 +74,4 @@ public MyEpicGuiScreen extends CGuiScreen {
 }
 ```
 
-Getting a hang of this? Dig deeper by going through [Getting Started](CGUI---Getting-Started).
+Getting a hang of this? Dig deeper by going through [Getting Started](/LambdaLib/wiki/CGUI-Getting-Started).
