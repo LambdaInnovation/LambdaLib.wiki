@@ -294,7 +294,8 @@ you are at the end this documentation, I believe you are good enough to find tha
 
 Some directions:
 
-* Get familiar with built-in components
+* Get familiar with built-in components (`cn.lambdalib.cgui.gui.component`)
+* Get familiar with default events (`cn.lambdalib.cgui.gui.event`)
 * Know how to use the CGui font API
 * Try to use the editor with code combined creatively
 
