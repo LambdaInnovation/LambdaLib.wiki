@@ -41,6 +41,8 @@ You must use `register` method on a type to indicate that it will be used in unh
 
 ## On recursive serialization
 
+Note: You might want to check out [S11n core API](S11n-core-API).
+
 With the statement above, we know that hintted serialization is more data-compact. In recursive serialization, we are trying to use this approach as much as possible, as the type of the field is known. However this will cause the polymorphic behaviour to be lost. For example:
 
 ```java
