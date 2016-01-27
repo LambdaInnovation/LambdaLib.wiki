@@ -105,7 +105,7 @@ public class EpicTileEntity extends TileEntity {
         this.fatness = fatness;
     }
     
-    // Note that this works to because parameters will automatically be trimmed.
+    // Note that this works too because parameters will automatically be trimmed.
     @Listener(channel="sync_fatness", side=Side.CLIENT)
     private void syncIndicator() {
         System.out.println("synced");
