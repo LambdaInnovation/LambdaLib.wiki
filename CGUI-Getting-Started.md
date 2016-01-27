@@ -259,7 +259,7 @@ tree is deep, it might be costy to copy everything, so judge and plan well.
 
 **Note**: By means of 'value copying' the component, a new instance of the component is
 created (using reflection), and all fields that is serializable are copied
-(According the rules of LambdaLib s11n API, but in brief, most public fields 
+(According the rules of [LambdaLib s11n API](/LambdaInnovation/LambdaLib/wiki/S11n-core-API), but in brief, most public fields 
 will be copied, plus those fields marked with `@SerializeIncluded`, minus those
 marked with `@SerializeExcluded`). So just create public states in your Component
  and they should copy normally.
