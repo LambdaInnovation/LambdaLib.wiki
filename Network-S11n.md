@@ -116,4 +116,4 @@ public class EpicTileEntity extends TileEntity {
 Misc
 ====
 
-When using the above API you always have to specify the sync target. At the moment the ```TargetPointHelper``` util might be very helpful.
+When using the above API you always have to specify the sync target. When you are trying to send to client the ```TargetPointHelper``` util might be very helpful.
