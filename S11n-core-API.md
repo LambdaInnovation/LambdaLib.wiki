@@ -76,5 +76,5 @@ The only useful API is possibly the one controlling how the fields are exposed. 
 Below are APIs that are built upon s11n core API:
 
 * CopyHelper
-* [Network s11n](../Network-S11n)
+* [Network s11n](Network-S11n)
 * XML s11n
